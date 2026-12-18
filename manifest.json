@@ -1,0 +1,10 @@
+{
+  "name": "Quản lý & Thêm Sản phẩm",
+  "short_name": "Quản lý & Thêm Sản phẩm",
+  "id": "vn.io.linhkienpinthapmuoi.wooapp",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "Ứng dụng quản lý & thêm sản phẩm WooCommerce cho Linh Kiện Pin Tháp Mười"
+}
